@@ -15,11 +15,15 @@ Temas previstos (se enlazan a medida que existan las notas):
 ## Notas
 
 - [Marcos de referencia, pose y matriz de rotación 2D](01-marcos-pose-y-rotacion-2d.md) — temas 1 y 2 (parte 2D)
+- [Matriz homogénea 2D](02-matriz-homogenea-2d.md) — rotar y trasladar en un solo producto: aplicar, componer e invertir
 
 ## Código
 
-Archivos de MATLAB de esta fase, en [`codigo/`](codigo/):
+Archivos de MATLAB de esta fase, en `codigo/`:
 
 - `R2.m` — matriz de rotación 2D para un ángulo en radianes.
 - `test_R2.m` — verifica las 5 propiedades de `R2` (correr para comprobar).
 - `ej1_cambio_de_marco.m` — aplica la fórmula completa `Ap = R*Bp + t`.
+- `T2.m` — matriz homogénea 2D (3×3) a partir de un ángulo y una traslación.
+- `Tinv2.m` — inversa de una matriz homogénea 2D, con `R'` y `-R'*t`.
+- `test_T2.m` — 7 pruebas de `T2` y `Tinv2` (correr para comprobar).
