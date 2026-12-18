@@ -30,4 +30,13 @@ pA_homog = T2(th, t) * [pB;1];
 pA_base  = R2(th) * pB + t;
 assert( norm(pA_homog(1:2) - pA_base) < tol )
 
+% Prueba 6: Tinv2 coincide con la inversa de MATLAB
+T  = T2(0.7, [2;1]);
+Ti = Tinv2(T);
+assert( norm(Ti - inv(T)) < tol )
+
+% Prueba 7: Tinv2(T) * T da la identidad
+assert( norm(Ti * T - eye(3)) < tol )
+
+disp('Todo bien: T2 y Tinv2 pasan las 7 pruebas')
 disp('Todo bien: T2 pasa las 5 pruebas')
