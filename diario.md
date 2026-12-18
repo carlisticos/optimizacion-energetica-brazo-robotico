@@ -10,3 +10,13 @@ Una entrada por sesión, la más reciente arriba. Los detalles viven en las nota
 - **Código en MATLAB:** función `R2.m` (rotación 2D), `test_R2.m` (verifica las 5 propiedades, todas pasan) y `ej1_cambio_de_marco.m` (aplica la fórmula completa y da $(1,2)$).
 - **Notas creadas:** [Marcos de referencia, pose y matriz de rotación 2D](01-rotaciones-y-htm/01-marcos-pose-y-rotacion-2d.md), con las figuras 1 y 2.
 - **Siguiente sesión:** matriz homogénea 2D (rotación + traslación en un solo producto, Corke 2.7–2.10) y paso a 3D.
+## 2026-12-18 — Matriz homogénea 2D (sección 1.3)
+
+Se retomó el proyecto tras las vacaciones. Se estudió la matriz homogénea
+en 2D: el 1 como canal constante que mete la traslación, la fila [0 0 1], y
+las tres operaciones (aplicar, componer, invertir). Se resolvieron a mano
+los ejercicios de cambio de marco, composición A→B→C e inversa. En MATLAB
+se crearon T2, Tinv2 y test_T2 (7 pruebas en verde) sobre el PC nuevo con el
+repo clonado por GitHub Desktop.
+
+Próxima sesión: rotaciones en 3D (Rx, Ry, Rz) y orden de rotación.
