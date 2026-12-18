@@ -39,4 +39,3 @@ assert( norm(Ti - inv(T)) < tol )
 assert( norm(Ti * T - eye(3)) < tol )
 
 disp('Todo bien: T2 y Tinv2 pasan las 7 pruebas')
-disp('Todo bien: T2 pasa las 5 pruebas')
