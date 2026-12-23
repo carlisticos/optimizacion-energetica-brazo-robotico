@@ -16,6 +16,7 @@ Temas previstos (se enlazan a medida que existan las notas):
 
 - [Marcos de referencia, pose y matriz de rotación 2D](01-marcos-pose-y-rotacion-2d.md) — temas 1 y 2 (parte 2D)
 - [Matriz homogénea 2D](02-matriz-homogenea-2d.md) — rotar y trasladar en un solo producto: aplicar, componer e invertir
+- [Rotaciones en 3D: Rx, Ry y Rz](03-rotaciones-3d.md) — deducción mirando desde la punta del eje fijo
 
 ## Código
 
@@ -26,4 +27,6 @@ Archivos de MATLAB de esta fase, en `codigo/`:
 - `ej1_cambio_de_marco.m` — aplica la fórmula completa `Ap = R*Bp + t`.
 - `T2.m` — matriz homogénea 2D (3×3) a partir de un ángulo y una traslación.
 - `Tinv2.m` — inversa de una matriz homogénea 2D, con `R'` y `-R'*t`.
+- `Rx.m`, `Ry.m`, `Rz.m` — rotaciones 3D alrededor de cada eje.
+- `test_R3.m` — 15 pruebas de las tres (correr para comprobar).
 - `test_T2.m` — 7 pruebas de `T2` y `Tinv2` (correr para comprobar).
