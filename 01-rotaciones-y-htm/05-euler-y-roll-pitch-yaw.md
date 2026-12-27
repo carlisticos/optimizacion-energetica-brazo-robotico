@@ -78,14 +78,32 @@ La coincidencia confirma que la función usa el mismo orden XYZ del libro.
 
 ## Bloqueo de cardán
 
-El experimento consiste en intercambiar roll y yaw, primero con un pitch cualquiera y luego con pitch = 90°. La Tabla 3 compara los resultados.
+### Qué pasa con los ejes
+
+Cada giro arrastra los ejes de los que van después: el roll mueve el eje de pitch, y el pitch mueve el eje de yaw. Por eso el pitch decide qué tan separados quedan los ejes de roll y yaw, como muestra la Tabla 3.
+
+| Pitch | Ángulo entre el eje de roll y el de yaw |
+|---|---|
+| 0° | 90° |
+| ±45° | 45° |
+| ±90° | 0° (alineados) |
+
+*Tabla 3. Separación entre los ejes de roll y yaw según el pitch.*
+
+A medida que el pitch se acerca a ±90°, roll y yaw se parecen cada vez más, hasta que giran sobre la misma línea. De tres giros distintos quedan dos.
+
+El objeto **no se traba**: todavía se puede llevar a cualquier orientación. Lo que falla es la descripción con tres ángulos, que en esa postura tiene infinitas respuestas.
+
+### El experimento
+
+El experimento consiste en intercambiar roll y yaw, primero con un pitch cualquiera y luego con pitch = 90°. La Tabla 4 compara los resultados.
 
 | Pitch (rad) | Roll y yaw: (0.1, 0.3) frente a (0.3, 0.1) |
 |---|---|
 | 0.2 | Matrices **distintas** |
 | π/2 (90°) | **La misma** matriz |
 
-*Tabla 3. Efecto de intercambiar roll y yaw.*
+*Tabla 4. Efecto de intercambiar roll y yaw.*
 
 Con pitch = 90° la matriz obtenida en los dos casos es:
 
@@ -97,14 +115,14 @@ Los valores 0.9211 y 0.3894 son el coseno y el seno de 0.4, que es la suma 0.1 +
 
 **Conclusión:** cuando pitch es 90°, roll y yaw giran sobre el mismo eje, y por eso se pierde un grado de libertad.
 
-Lo que la matriz "recuerda" depende del signo del pitch. Con −90° los dos ejes también quedan alineados, pero en sentidos opuestos. La Tabla 4 reúne dos pares de ángulos que dieron la misma orientación en cada caso.
+Lo que la matriz "recuerda" depende del signo del pitch. Con −90° los dos ejes también quedan alineados, pero en sentidos opuestos. La Tabla 5 reúne dos pares de ángulos que dieron la misma orientación en cada caso.
 
 | Pitch | Pares (roll, yaw) | Se conserva |
 |---|---|---|
 | 90° | (10°, 30°) y (14°, 26°) | roll + yaw = 40° |
 | −90° | (30°, 10°) y (10°, −10°) | roll − yaw = 20° |
 
-*Tabla 4. Cantidad que se conserva en cada singularidad.*
+*Tabla 5. Cantidad que se conserva en cada singularidad.*
 
 Con pitch = 90° importa la **suma** y con pitch = −90° la **resta**.
 
@@ -116,8 +134,13 @@ En ZYZ pasa lo mismo cuando θ = 0, porque los dos giros en z quedan pegados:
 R = R_z(\varphi)\,R_z(\psi) = R_z(\varphi+\psi)
 ```
 
+### En el brazo
+
+La pinza acumula los giros de todas las juntas. Cuando mira hacia abajo, el eje de la muñeca (roll) queda vertical, igual que el de la base (yaw), y los dos giran la pinza en la misma dirección. Se parece al bloqueo, aunque la base además puede desplazar la pinza.
+
 ## Errores comunes
 
+- Creer que en el bloqueo el objeto no se puede mover.
 - Dar tres ángulos sin decir la secuencia.
 - Usar grados donde las funciones esperan radianes.
 - Decir que en la singularidad los ángulos son iguales. Los que coinciden son los **ejes** de giro.
