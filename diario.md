@@ -25,3 +25,10 @@ repo clonado por GitHub Desktop.
 Se estudió la regla de la mano derecha, el teorema de Euler y las rotaciones Rx, Ry y Rz, deducidas mirando desde la punta del eje fijo. En MATLAB: Rx, Ry, Rz y test_R3.
 
 Próxima sesión: composición y orden de rotación.
+
+## 2026-12-26 — Orden de rotación y ángulos (secciones 1.5 y 1.6)
+
+- **Temas cubiertos:** por qué las rotaciones no conmutan (experimento con el celular), Euler ZYZ, roll-pitch-yaw y bloqueo de cardán.
+- **Código en MATLAB:** `orden_rotaciones.m` y la función `Rrpy.m`, comprobada contra el ejemplo del libro.
+- **Notas creadas:** [Composición de rotaciones](01-rotaciones-y-htm/04-composicion-de-rotaciones.md) y [Euler y roll-pitch-yaw](01-rotaciones-y-htm/05-euler-y-roll-pitch-yaw.md).
+- **Siguiente sesión:** cuaterniones (solo la idea) y matriz homogénea 4×4. Queda pendiente leer 2.2.1.3.
