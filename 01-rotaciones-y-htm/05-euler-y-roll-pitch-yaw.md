@@ -97,6 +97,17 @@ Los valores 0.9211 y 0.3894 son el coseno y el seno de 0.4, que es la suma 0.1 +
 
 **Conclusión:** cuando pitch es 90°, roll y yaw giran sobre el mismo eje, y por eso se pierde un grado de libertad.
 
+Lo que la matriz "recuerda" depende del signo del pitch. Con −90° los dos ejes también quedan alineados, pero en sentidos opuestos. La Tabla 4 reúne dos pares de ángulos que dieron la misma orientación en cada caso.
+
+| Pitch | Pares (roll, yaw) | Se conserva |
+|---|---|---|
+| 90° | (10°, 30°) y (14°, 26°) | roll + yaw = 40° |
+| −90° | (30°, 10°) y (10°, −10°) | roll − yaw = 20° |
+
+*Tabla 4. Cantidad que se conserva en cada singularidad.*
+
+Con pitch = 90° importa la **suma** y con pitch = −90° la **resta**.
+
 Se puede imaginar con tres aros, uno dentro de otro: en cierta posición del aro del medio, los ejes del aro exterior y del interior quedan alineados y girar cualquiera produce el mismo movimiento.
 
 En ZYZ pasa lo mismo cuando θ = 0, porque los dos giros en z quedan pegados:
@@ -114,5 +125,4 @@ R = R_z(\varphi)\,R_z(\psi) = R_z(\varphi+\psi)
 
 ## Preguntas que me quedan
 
-- [ ] ¿Qué pasa con pitch = −90°? ¿La matriz sigue dependiendo de la suma de roll y yaw?
 - [ ] Leer la sección 2.2.1.3 (singularidades y bloqueo de cardán), p. 31–33.
