@@ -19,6 +19,7 @@ Temas previstos (se enlazan a medida que existan las notas):
 - [Rotaciones en 3D: Rx, Ry y Rz](03-rotaciones-3d.md) — deducción mirando desde la punta del eje fijo
 - [Composición de rotaciones: el orden importa](04-composicion-de-rotaciones.md) — experimento con un celular y comprobación con matrices
 - [Ángulos de Euler y roll-pitch-yaw](05-euler-y-roll-pitch-yaw.md) — 12 secuencias y bloqueo de cardán
+- [Ángulo-eje y cuaterniones](06-angulo-eje-y-cuaterniones.md) — un solo giro guardado en 4 números
 
 ## Código
 

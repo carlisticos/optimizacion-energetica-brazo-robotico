@@ -32,3 +32,10 @@ Próxima sesión: composición y orden de rotación.
 - **Código en MATLAB:** `orden_rotaciones.m` y la función `Rrpy.m`, comprobada contra el ejemplo del libro.
 - **Notas creadas:** [Composición de rotaciones](01-rotaciones-y-htm/04-composicion-de-rotaciones.md) y [Euler y roll-pitch-yaw](01-rotaciones-y-htm/05-euler-y-roll-pitch-yaw.md).
 - **Siguiente sesión:** cuaterniones (solo la idea) y matriz homogénea 4×4. Queda pendiente leer 2.2.1.3.
+
+## 2026-12-27 — Práctica de roll-pitch-yaw y cuaterniones (secciones 1.6 y 1.7)
+
+- **Temas cubiertos:** repaso de 1.6 con un laboratorio interactivo (singularidad en pitch = ±90°), ángulo-eje y cuaterniones.
+- **Código en MATLAB:** comprobación de que (1, 1, 1) es el eje de `Rx(pi/2)*Ry(pi/2)`.
+- **Notas:** ampliada [Euler y roll-pitch-yaw](01-rotaciones-y-htm/05-euler-y-roll-pitch-yaw.md) y creada [Ángulo-eje y cuaterniones](01-rotaciones-y-htm/06-angulo-eje-y-cuaterniones.md).
+- **Siguiente sesión:** matriz homogénea 4×4 (sección 1.8), con `T3.m` y `Tinv3.m`.
