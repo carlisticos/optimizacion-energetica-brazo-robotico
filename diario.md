@@ -39,3 +39,11 @@ Próxima sesión: composición y orden de rotación.
 - **Código en MATLAB:** comprobación de que (1, 1, 1) es el eje de `Rx(pi/2)*Ry(pi/2)`.
 - **Notas:** ampliada [Euler y roll-pitch-yaw](01-rotaciones-y-htm/05-euler-y-roll-pitch-yaw.md) y creada [Ángulo-eje y cuaterniones](01-rotaciones-y-htm/06-angulo-eje-y-cuaterniones.md).
 - **Siguiente sesión:** matriz homogénea 4×4 (sección 1.8), con `T3.m` y `Tinv3.m`.
+
+## 2026-12-31 — Matriz homogénea 4×4 (sección 1.8)
+
+- **Temas cubiertos:** la pose como una sola matriz, encadenar marcos e invertir. Se resolvió a mano el recorrido avanzar, girar y avanzar.
+- **Código en MATLAB:** `T3.m` y `Tinv3.m`; el recorrido coincide con la hoja y `T * Tinv3(T)` da la identidad.
+- **Notas creadas:** [Matriz homogénea 4×4](01-rotaciones-y-htm/07-matriz-homogenea-3d.md).
+- **Estado:** fase 1 terminada. Quedan como lectura opcional las p. 31–33 y 37–39.
+- **Siguiente sesión:** fase 2, Denavit-Hartenberg y cinemática directa (Corke cap. 7).

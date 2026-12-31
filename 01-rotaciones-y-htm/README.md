@@ -20,6 +20,7 @@ Temas previstos (se enlazan a medida que existan las notas):
 - [Composición de rotaciones: el orden importa](04-composicion-de-rotaciones.md) — experimento con un celular y comprobación con matrices
 - [Ángulos de Euler y roll-pitch-yaw](05-euler-y-roll-pitch-yaw.md) — 12 secuencias y bloqueo de cardán
 - [Ángulo-eje y cuaterniones](06-angulo-eje-y-cuaterniones.md) — un solo giro guardado en 4 números
+- [Matriz homogénea 4×4](07-matriz-homogenea-3d.md) — pose, encadenar marcos e invertir
 
 ## Código
 
@@ -33,5 +34,7 @@ Archivos de MATLAB de esta fase, en `codigo/`:
 - `Rx.m`, `Ry.m`, `Rz.m` — rotaciones 3D alrededor de cada eje.
 - `orden_rotaciones.m` — compara los dos órdenes de giro, directo y paso a paso.
 - `Rrpy.m` — matriz de rotación a partir de roll, pitch y yaw (XYZ).
+- `T3.m` — matriz homogénea 4×4 a partir de R (3×3) y t (3×1).
+- `Tinv3.m` — inversa de una matriz homogénea 4×4.
 - `test_R3.m` — 15 pruebas de las tres (correr para comprobar).
 - `test_T2.m` — 7 pruebas de `T2` y `Tinv2` (correr para comprobar).
